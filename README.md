@@ -8,4 +8,4 @@ Press left click or spacebar to start the game!
 
 ## Demo
 
-![Play it here!](https://rocketblaster.itch.io/flappy-bird-game)
+[Play it here!](https://rocketblaster.itch.io/flappy-bird-game)
